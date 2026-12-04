@@ -100,41 +100,17 @@ An AI-focused project exploring research assistance and knowledge retrieval.
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/debojyotiworld-sketch">
-    <picture>
-      <source
-        srcset="https://github-readme-stats.vercel.app/api?username=debojyotiworld-sketch&show_icons=true&hide_border=true&rank_icon=github&theme=github_dark"
-        media="(prefers-color-scheme: dark)"
-      />
-      <source
-        srcset="https://github-readme-stats.vercel.app/api?username=debojyotiworld-sketch&show_icons=true&hide_border=true&rank_icon=github&theme=default"
-        media="(prefers-color-scheme: light)"
-      />
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=debojyotiworld-sketch&show_icons=true&hide_border=true&rank_icon=github&theme=default"
-        height="165"
-        alt="Debojyoti's GitHub statistics"
-      />
-    </picture>
-  </a>
-  <a href="https://github.com/debojyotiworld-sketch">
-    <picture>
-      <source
-        srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=debojyotiworld-sketch&layout=compact&hide_border=true&theme=github_dark"
-        media="(prefers-color-scheme: dark)"
-      />
-      <source
-        srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=debojyotiworld-sketch&layout=compact&hide_border=true&theme=default"
-        media="(prefers-color-scheme: light)"
-      />
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=debojyotiworld-sketch&layout=compact&hide_border=true&theme=default"
-        height="165"
-        alt="Most used programming languages"
-      />
-    </picture>
-  </a>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+    <img src="./profile/stats-light.svg" height="165" alt="Debojyoti's GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+    <img src="./profile/top-langs-light.svg" height="165" alt="Most used programming languages" />
+  </picture>
+</p><!-- These SVG cards are generated and updated automatically by GitHub Actions. -->
 
 ## 🤝 Connect With Me
 
